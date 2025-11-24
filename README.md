@@ -66,7 +66,7 @@
     <tr>
       <td align="center">
         <a href="https://leetcode.com/u/NisargB4080/">
-          <img src="https://leetcode-badge-showcase.vercel.app/api?username=NisargB4080&animated=true" alt="LeetCode Badges" /><br>
+          <img src="https://leetcode-badge-showcase.vercel.app/api?username=NisargB4080&animated=true&theme=dark" alt="LeetCode Badges" /><br>
           <b>LeetCode Profile</b>
         </a>
       </td>
